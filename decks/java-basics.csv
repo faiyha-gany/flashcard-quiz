@@ -1,0 +1,14 @@
+# Format: question;answer
+# Lines starting with # are comments.
+Which keyword creates a new object?;new
+Which data type stores whole numbers?;int
+Which data type stores true or false?;boolean
+Which method is the starting point of a Java program?;main
+Which keyword makes an attribute only visible inside its class?;private
+Which loop runs at least once?;do-while
+Which keyword is used to inherit from a class?;extends
+Which keyword is used to implement an interface?;implements
+What is the index of the first element in an array?;0
+Which method compares the content of two Strings?;equals
+Which keyword exits a loop immediately?;break
+Which class reads input from the console?;Scanner
